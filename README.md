@@ -2,7 +2,7 @@
 
 Un navigateur pour Windows pensé pour les connexions lentes et les forfaits limités : il économise les données, protège la vie privée et regroupe toutes les notifications au même endroit.
 
-**[Télécharger Baobab pour Windows](https://github.com/jordanT667/baobab/releases/latest/download/Baobab-Setup-0.5.0.exe)** (version 0.5.0, 118 Mo, Windows 10 ou 11, 64 bits)
+**[Télécharger Baobab pour Windows](https://github.com/jordanT667/baobab/releases/latest/download/Baobab-Setup-0.5.1.exe)** (version 0.5.1, 118 Mo, Windows 10 ou 11, 64 bits)
 
 ![Page d'accueil](captures/02-accueil.png)
 
@@ -25,7 +25,7 @@ Un navigateur pour Windows pensé pour les connexions lentes et les forfaits lim
 
 ## Installer
 
-1. Télécharge `Baobab-Setup-0.5.0.exe` depuis la [dernière version](https://github.com/jordanT667/baobab/releases/latest).
+1. Télécharge `Baobab-Setup-0.5.1.exe` depuis la [dernière version](https://github.com/jordanT667/baobab/releases/latest).
 2. Lance-le. L'installateur n'est pas signé : Windows affiche « Windows a protégé votre ordinateur ». Clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Choisis le dossier d'installation. Un raccourci est créé sur le bureau.
 
